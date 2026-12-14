@@ -3,7 +3,7 @@
 # dependencies = [
 #     "marimo",
 #     "numpy>=2.4.3",
-#     "volviewer>=0.1.0",
+#     "volviewer>=0.1.2",
 # ]
 # ///
 

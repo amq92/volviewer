@@ -7,7 +7,7 @@ No export or separate viewer needed.
 
 ## Install
 
-Requires Python 3.13 or newer. Add the package from PyPI with `uv`:
+Requires Python 3.11 or newer. Add the package from PyPI with `uv`:
 
 ```bash
 uv add volviewer
@@ -57,11 +57,9 @@ value
 
 ## Demo notebook
 
-The [interactive demo](https://github.com/amq92/volviewer/blob/main/notebooks/interactive_demo.py) shows how to explore a volume and adjust the viewer without recreating it.
+[Try the interactive demo in your browser](https://amq92.github.io/volviewer/). It shows how to explore a volume and adjust the viewer without recreating it.
 
-Run it to try the workflow before using your own data.
-
-From the repository root, open the demo in a sandbox:
+Prefer to run it locally? [View the demo notebook on GitHub](https://github.com/amq92/volviewer/blob/main/notebooks/interactive_demo.py), then open it from the repository root:
 
 ```bash
 uv run marimo edit notebooks/interactive_demo.py --sandbox
