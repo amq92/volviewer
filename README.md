@@ -7,7 +7,7 @@ No export or separate viewer needed.
 
 ## Install
 
-Requires Python 3.13 or newer. Once the first release is on PyPI, add the package with `uv`:
+Requires Python 3.13 or newer. Add the package from PyPI with `uv`:
 
 ```bash
 uv add volviewer
@@ -17,12 +17,6 @@ Or install it using `pip`:
 
 ```bash
 python -m pip install volviewer
-```
-
-Until then, install from GitHub:
-
-```bash
-uv add "volviewer @ git+https://github.com/amq92/volviewer.git"
 ```
 
 ## Try it in Marimo

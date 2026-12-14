@@ -3,7 +3,7 @@
 # dependencies = [
 #     "marimo",
 #     "numpy>=2.5.2",
-#     "volviewer @ git+https://github.com/amq92/volviewer.git",
+#     "volviewer>=0.1.0",
 # ]
 # ///
 
