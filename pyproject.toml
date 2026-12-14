@@ -34,5 +34,8 @@ dependencies = [
 Repository = "https://github.com/amq92/volviewer"
 Issues = "https://github.com/amq92/volviewer/issues"
 
+[project.optional-dependencies]
+test = ["pytest"]
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/volviewer"]
