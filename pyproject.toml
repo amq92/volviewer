@@ -6,6 +6,7 @@ build-backend = "hatchling.build"
 name = "volviewer"
 version = "0.1.0"
 description = "Experimental marimo/anywidget volume inspector"
+readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
   "anywidget",
