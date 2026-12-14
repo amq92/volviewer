@@ -1,4 +1,4 @@
-<h1 align="center">volviewer</h1>
+<h1 align="center"><img src="assets/logo.svg" alt="volviewer" width="355"></h1>
 
 <div align="center">Inspect 3D volumes in your notebook with GPU-accelerated rendering.
 <br/>
