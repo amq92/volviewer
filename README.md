@@ -1,4 +1,4 @@
-<h1 align="center"><img src="assets/logo.svg" alt="volviewer" width="355"></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/amq92/volviewer/main/assets/logo.svg" alt="volviewer" width="355"></h1>
 
 <div align="center">Inspect 3D volumes in your notebook with GPU-accelerated rendering.
 <br/>
@@ -7,16 +7,22 @@ No export or separate viewer needed.
 
 ## Install
 
-Requires Python 3.13 or newer. Add the package to your project with `uv`:
+Requires Python 3.13 or newer. Once the first release is on PyPI, add the package with `uv`:
 
 ```bash
-uv add "volviewer @ git+https://github.com/amq92/volviewer.git"
+uv add volviewer
 ```
 
 Or install it using `pip`:
 
 ```bash
-python -m pip install "git+https://github.com/amq92/volviewer.git"
+python -m pip install volviewer
+```
+
+Until then, install from GitHub:
+
+```bash
+uv add "volviewer @ git+https://github.com/amq92/volviewer.git"
 ```
 
 ## Try it in Marimo
@@ -57,7 +63,7 @@ value
 
 ## Demo notebook
 
-The [interactive demo](notebooks/interactive_demo.py) shows how to explore a volume and adjust the viewer without recreating it.
+The [interactive demo](https://github.com/amq92/volviewer/blob/main/notebooks/interactive_demo.py) shows how to explore a volume and adjust the viewer without recreating it.
 
 Run it to try the workflow before using your own data.
 
