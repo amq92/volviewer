@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "volviewer"
-version = "0.1.2"
+version = "0.1.3"
 description = "Interactive 3D volume viewing widgets for Python notebooks"
 readme = "README.md"
 requires-python = ">=3.11"
