@@ -1,8 +1,8 @@
 # /// script
-# requires-python = ">=3.13"
+# requires-python = ">=3.11"
 # dependencies = [
 #     "marimo",
-#     "numpy>=2.5.2",
+#     "numpy>=2.4.3",
 #     "volviewer>=0.1.0",
 # ]
 # ///
