@@ -55,6 +55,17 @@ value = viewer.selected_value  # 0.9944023489952087
 value
 ```
 
+## Demo notebook
+
+The [interactive demo](notebooks/interactive_demo.py) shows how to explore a volume and adjust the viewer without recreating it.
+
+Run it to try the workflow before using your own data.
+
+From the repository root, open the demo in a sandbox:
+
+```bash
+uv run marimo edit notebooks/interactive_demo.py --sandbox
+```
 
 ## Parameters and attributes
 
