@@ -1,7 +1,9 @@
 <h1 align="center">volviewer</h1>
 
-Inspect 3D NumPy volumes in your notebook with GPU-accelerated rendering.
+<div align="center">Inspect 3D volumes in your notebook with GPU-accelerated rendering.
+<br/>
 No export or separate viewer needed.
+</div>
 
 ## Install
 
