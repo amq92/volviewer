@@ -2,15 +2,34 @@ name: Deploy demo to GitHub Pages
 
 on:
   workflow_dispatch:
+  workflow_run:
+    workflows: [Publish to PyPI]
+    types: [completed]
 
 permissions:
   contents: read
 
 jobs:
   build:
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'release')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+      - name: Verify released version
+        if: github.event_name == 'workflow_run'
+        env:
+          RELEASE_TAG: ${{ github.event.workflow_run.head_branch }}
+        run: |
+          python - <<'PY'
+          import os
+          import pathlib
+          import tomllib
+
+          version = tomllib.loads(pathlib.Path("pyproject.toml").read_text())["project"]["version"]
+          assert os.environ["RELEASE_TAG"] == f"v{version}", "Release tag must match pyproject.toml version"
+          PY
       - uses: astral-sh/setup-uv@v6
       - name: Check browser compatibility
         run: uv run --with 'marimo==0.26.1' marimo check notebooks/interactive_demo.py --select MW
